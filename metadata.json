@@ -1,0 +1,7 @@
+{
+  "name": "BoxIndex",
+  "description": "Mobile-first physical organization and digital inventory app using QR codes to track items across storage boxes.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
